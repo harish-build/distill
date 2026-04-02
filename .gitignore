@@ -28,3 +28,7 @@ Thumbs.db
 # Build
 dist/
 build/
+
+# Local docs and AI instructions
+docs/
+AGENTS.md
